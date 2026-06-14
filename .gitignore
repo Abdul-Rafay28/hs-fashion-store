@@ -9,9 +9,8 @@ backend/.env
 frontend/.env
 backend/.env.example
 frontend/.env.example
-.env
-.env.*
 audit-*.png
 verify-*.png
 tmp-*.png
 tmp-*.txt
+config.bat
